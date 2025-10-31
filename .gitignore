@@ -1,0 +1,16 @@
+# Backend
+ProjectManager.API/bin/
+ProjectManager.API/obj/
+ProjectManager.API/*.db
+ProjectManager.API/*.db-shm
+ProjectManager.API/*.db-wal
+ProjectManager.API/.vs/
+
+# Frontend
+frontend/node_modules/
+frontend/build/
+frontend/.env
+
+# OS files
+.DS_Store
+Thumbs.db
