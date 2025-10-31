@@ -46,6 +46,7 @@ builder.Services.AddCors(options =>
 
 // Services
 builder.Services.AddScoped<IAuthService, AuthService>();
+builder.Services.AddScoped<ISchedulerService, SchedulerService>();
 
 var app = builder.Build();
 
